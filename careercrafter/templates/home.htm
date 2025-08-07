@@ -1,0 +1,51 @@
+{% extends "layout.htm" %}
+{% block content %}
+
+<div class="">
+    <div class="banner-bg-section d-flex flex-column justify-content-center">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <div class="banner-section pt-2">
+                <h1 class="main-head text-center pt-2">Welcome To <br><span class="">Career Crafter</span></h1>
+                <p class="text-center main-p">
+                  Welcome to the exciting world of personality types and career guidance! At Career Crafter, we explore human personality using the Myers-Briggs Type Indicator (MBTI). This well-known tool sorts people into 16 personality types, each with its own special traits defined by combinations of Extraversion (E), Introversion (I), Sensing (S), Intuition (N), Thinking (T), Feeling (F), Judging (J), and Perceiving (P).Our platform is designed to provide personalized insights into potential career paths that best suit your personality type. Let Career Crafter be your trusted guide on the path to professional success and personal fulfillment. Start your journey today and discover the career that's tailor-made for you!
+                </p>
+            </div>
+            <div class="text-center">
+              <a href="#" id="testNowLink" class="btn btn-dark main-btn">Test Now</a>
+          </div>
+          <div id="instructionModal" class="modal">
+              <div class="modal-content">
+                  <span class="close-button">&times;</span>
+                  <h2>Instructions</h2>
+                  <p>Here are the instructions for taking the test:</p>
+                  <ul>
+                      <li>Read each question carefully.</li>
+                      <li>Select the answer that best describes you.</li>
+                      <li>Be honest in your responses.</li>
+                      <li>There are a total of 60 mandatory questions that must all be completed.</li>
+                      <li>If you want to refer in the future, you must be logged in. <a href="{{ url_for('login') }}">Log In</a></li>
+                      <li>Click "Submit" once you have completed all questions.</li>
+                  </ul>
+                  <div class="text-center mt-3">
+                      <a href="{{ url_for('predict') }}" class="btn btn-primary">Proceed to Test</a>
+                  </div>
+              </div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>    
+    <div class="about-section pt-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <h1 class="main-head">Contact Us</h1>
+            <span><i class="fa fa-envelope"></i>careercrafters6mp@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+{% endblock content %}
+
